@@ -2,7 +2,7 @@ import sqlite3
 from datetime import datetime
 from pathlib import Path
 
-from models.scheme import FileMeta, ChunkMeta
+from src.models.scheme import FileMeta, ChunkMeta
 from src.utils.log_util import logger
 
 

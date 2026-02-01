@@ -22,6 +22,3 @@ class ModelManage:
         if cls._instance is None:
             cls._instance = cls()
         return cls._instance
-
-
-model_manage = ModelManage.get_instance()

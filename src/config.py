@@ -2,7 +2,7 @@ import logging
 from pathlib import Path
 
 from pydantic_settings import BaseSettings
-from utils.log_util import logger
+from src.utils.log_util import logger
 
 
 class Config(BaseSettings):

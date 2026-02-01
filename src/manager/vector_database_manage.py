@@ -6,7 +6,7 @@ from langchain_core.documents import Document
 from langchain_text_splitters import MarkdownTextSplitter
 
 from src.config import get_config
-from models.scheme import FileMeta, ChunkMeta, SearchResult
+from src.models.scheme import FileMeta, ChunkMeta, SearchResult
 from src.manager.model_manage import ModelManage
 from src.manager.sql_lite_manage import SqlLiteManage
 from src.utils.file_util import calculate_sha256, get_files_recursively

@@ -29,10 +29,8 @@ class ChunkMeta:
 
 @dataclass
 class SearchResult:
-    """Search result with chunk location info."""
     content: str
     score: float
-    # Location info
     file_path: str
     knowledge_base: str
     chunk_index: int

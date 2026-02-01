@@ -10,7 +10,6 @@ FIXTURE_PATH = Path(__file__).parent / "fixture" / "sample_kb"
 
 @pytest.fixture(scope="class")
 def vector_db():
-    """Setup vector database. Config initialized in conftest.py."""
     model = ModelManage.get_instance()
     return VectorDatabaseManage(model)
 
@@ -25,5 +24,5 @@ class TestVectorDatabase:
     @pytest.mark.asyncio
     async def test_search(self, vector_db):
         await vector_db.index_knowledge_base(FIXTURE_PATH)
-        results = await vector_db.search("space V", k=5, kb_path=FIXTURE_PATH)
+        results = await vector_db.search("space Vector", k=5, kb_path=FIXTURE_PATH)
         assert len(results) > 0
