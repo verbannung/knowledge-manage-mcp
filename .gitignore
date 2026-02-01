@@ -18,3 +18,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+.DS_Store
+
+.knowledge/
+*.faiss
+*.pkl
+meta.db
